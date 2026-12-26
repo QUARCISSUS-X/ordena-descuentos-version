@@ -3,9 +3,9 @@
     "ordena-descuentos@quarcissus-x.github.io": {
       "updates": [
         {
-          "version": "29.0.0",
-          "update_link": "https://github.com/QUARCISSUS-X/ordena-descuentos-version/releases/download/v29.0.0/ordena-descuentos-29.0.0-firefox-firmado.xpi",
-          "update_hash": "sha256:b7ef9e7418ad81310475f890acb3c010f2d24bd8ff0cc523a9b1e67fcbbcf2fc",
+          "version": "30.0.0",
+          "update_link": "https://github.com/QUARCISSUS-X/ordena-descuentos-version/releases/download/v30.0.0/ordena-descuentos-30.0.0-firefox-firmado.xpi",
+          "update_hash": "sha256:1a69d58a3872dff4cb6b3c4692b28b6fae1972d74ece90a94e04917b9ab6326c",
           "applications": { "gecko": { "strict_min_version": "140.0" } }
         }
       ]
